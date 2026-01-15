@@ -1,1 +1,2 @@
-# sw.js
+self.addEventListener('fetch', () => {});
+navigator.serviceWorker.register('sw.js');
